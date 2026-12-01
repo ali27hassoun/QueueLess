@@ -10,9 +10,9 @@ import {
 } from 'lucide-react'
 
 import { useState } from 'react'
-import { saveTicket, getActiveTicket } from '../utils/ticketUtils'
+import { saveTicket, getActiveTicket } from '../../utils/ticketUtils'
 import { useNavigate } from 'react-router-dom'
-import '../styles/Departments.css'
+import '../../styles/Departments.css'
 
 
 const departments = [

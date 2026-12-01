@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react'
 import { Clock, Ticket, CheckCircle, XCircle } from 'lucide-react'
 
-import { getTicketHistory } from '../utils/ticketUtils'
-import '../styles/History.css'
+import { getTicketHistory } from '../../utils/ticketUtils'
+import '../../styles/History.css'
 
 function History() {
   const [history, setHistory] = useState([])

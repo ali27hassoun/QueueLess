@@ -2,8 +2,8 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Clock, Users, Ticket, XCircle } from 'lucide-react'
 
-import { getActiveTicket, removeTicket } from '../utils/ticketUtils'
-import '../styles/MyTicket.css'
+import { getActiveTicket, removeTicket } from '../../utils/ticketUtils'
+import '../../styles/MyTicket.css'
 
 function MyTicket() {
   const navigate = useNavigate()

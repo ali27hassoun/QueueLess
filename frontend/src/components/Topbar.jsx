@@ -9,15 +9,29 @@ function Topbar() {
   const location = useLocation()
 
   const pageTitles = {
+    // Student pages
     '/dashboard': 'Dashboard',
     '/departments': 'Departments',
     '/my-ticket': 'My Ticket',
-    '/history': 'History'
+    '/history': 'History',
+
+    // Employee pages
+    '/employee-dashboard': 'Dashboard',
+    '/employee-queues': 'My Queues',
+    '/employee-tickets': 'Tickets',
+
+    // Admin pages
+    '/admin-dashboard': 'Dashboard'
   }
 
   const currentTitle = pageTitles[location.pathname] || 'Dashboard'
 
-  const studentEmail = sessionStorage.getItem('queuelessUser')
+  const role = sessionStorage.getItem('queuelessRole')
+  const userEmail = sessionStorage.getItem('queuelessUser')
+
+  const roleName = role
+    ? role.charAt(0).toUpperCase() + role.slice(1)
+    : 'User'
 
   return (
     <header className="topbar">
@@ -25,7 +39,7 @@ function Topbar() {
       {/* Page Title */}
       <div className="topbar-title">
         <h2>{currentTitle}</h2>
-        <p>Welcome to your student portal</p>
+        <p>Welcome to your {roleName.toLowerCase()} portal</p>
       </div>
 
       {/* Right Side */}
@@ -59,8 +73,8 @@ function Topbar() {
           </div>
 
           <div className="profile-info">
-            <span className="profile-name">Student</span>
-            <span className="profile-email">{studentEmail}</span>
+            <span className="profile-name">{roleName}</span>
+            <span className="profile-email">{userEmail}</span>
           </div>
         </div>
 

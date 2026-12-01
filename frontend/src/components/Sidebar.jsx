@@ -13,7 +13,7 @@ function Sidebar() {
   const navigate = useNavigate()
 
   const handleLogout = () => {
-    sessionStorage.removeItem('queuelessUser')
+    sessionStorage.removeItem('queuelessRole')
     navigate('/')
   }
 

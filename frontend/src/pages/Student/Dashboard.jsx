@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
-import { getActiveTicket } from '../utils/ticketUtils'
+import { getActiveTicket } from '../../utils/ticketUtils'
 
-import '../styles/Dashboard.css'
+import '../../styles/Dashboard.css'
 
 import {
   FileText,

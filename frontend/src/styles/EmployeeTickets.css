@@ -1,0 +1,296 @@
+/* ================================
+   EMPLOYEE TICKETS PAGE
+================================ */
+
+.employee-tickets-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-bottom: 30px;
+}
+
+/* Page Heading */
+
+.tickets-page-heading h1 {
+  font-size: 30px;
+  color: #172554;
+  margin: 8px 0;
+}
+
+.tickets-page-heading p {
+  color: #64748b;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Statistics */
+
+.ticket-statistics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.ticket-stat-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.ticket-stat-icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.completed-icon {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.waiting-icon {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.skipped-icon {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.ticket-stat-card div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ticket-stat-card span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.ticket-stat-card strong {
+  color: #172554;
+  font-size: 24px;
+}
+
+/* Ticket History Container */
+
+.ticket-history-section {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.ticket-history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.ticket-history-heading h2 {
+  color: #172554;
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.ticket-history-heading p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.ticket-total {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Search and Filters */
+
+.ticket-filters {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.ticket-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  color: #94a3b8;
+  background: white;
+}
+
+.ticket-search:focus-within {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.ticket-search input {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  outline: none;
+  color: #334155;
+  font-size: 13px;
+  background: transparent;
+}
+
+.ticket-search input::placeholder {
+  color: #94a3b8;
+}
+
+.ticket-filters select {
+  min-width: 160px;
+  padding: 11px 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  color: #475569;
+  background: white;
+  font-size: 13px;
+  cursor: pointer;
+  outline: none;
+}
+
+.ticket-filters select:focus {
+  border-color: #60a5fa;
+}
+
+/* Ticket Table */
+
+.ticket-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.employee-ticket-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.employee-ticket-table th {
+  padding: 14px 12px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.employee-ticket-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.employee-ticket-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.employee-ticket-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.employee-ticket-table td strong {
+  color: #1d4ed8;
+}
+
+/* Ticket Status Badges */
+
+.ticket-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ticket-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.ticket-status.waiting {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.ticket-status.skipped {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.ticket-status.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Empty Search Results */
+
+.no-tickets {
+  text-align: center;
+  color: #94a3b8 !important;
+  padding: 35px !important;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .ticket-statistics {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ticket-history-section {
+    padding: 18px;
+  }
+
+  .ticket-filters {
+    flex-direction: column;
+  }
+
+  .ticket-filters select {
+    width: 100%;
+  }
+
+  .ticket-history-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .tickets-page-heading h1 {
+    font-size: 25px;
+  }
+}
+
+.ticket-status.in-service {
+  background: #dbeafe;
+  color: #1d4ed8;
+}

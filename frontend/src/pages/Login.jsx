@@ -11,20 +11,46 @@ function Login() {
 
   const navigate = useNavigate()
 
-  const handleLogin = (e) => {
-    e.preventDefault()
+ const handleLogin = (e) => {
+  e.preventDefault()
 
-    if (
-      email === 'student@queueless.com' &&
-      password === 'student123'
-    ) {
-      sessionStorage.setItem('queuelessUser', email)
-      setError('')
-      navigate('/dashboard')
-    } else {
-      setError('Invalid email or password. Please try again.')
-    }
+  if (
+    email === 'student@queueless.com' &&
+    password === 'student123'
+  ) {
+    sessionStorage.setItem('queuelessUser', email)
+    sessionStorage.setItem('queuelessRole', 'student')
+
+    setError('')
+    navigate('/dashboard')
   }
+
+  else if (
+    email === 'employee@queueless.com' &&
+    password === 'employee123'
+  ) {
+    sessionStorage.setItem('queuelessUser', email)
+    sessionStorage.setItem('queuelessRole', 'employee')
+
+    setError('')
+    navigate('/employee-dashboard')
+  }
+
+  else if (
+    email === 'admin@queueless.com' &&
+    password === 'admin123'
+  ) {
+    sessionStorage.setItem('queuelessUser', email)
+    sessionStorage.setItem('queuelessRole', 'admin')
+
+    setError('')
+    navigate('/admin-dashboard')
+  }
+
+  else {
+    setError('Invalid email or password. Please try again.')
+  }
+}
 
   return (
     <main className="login-page">

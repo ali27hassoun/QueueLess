@@ -1,0 +1,487 @@
+/* ================================
+   EMPLOYEE MY QUEUE PAGE
+================================ */
+
+.employee-queues-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-bottom: 30px;
+}
+
+/* Page Heading */
+
+.queues-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.employee-label {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.queues-page-heading h1 {
+  font-size: 30px;
+  color: #172554;
+  margin: 8px 0;
+}
+
+.queues-page-heading p {
+  color: #64748b;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Assigned Queue Overview */
+
+.queue-overview-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.queue-overview-info span {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.queue-overview-info h2 {
+  color: #172554;
+  font-size: 23px;
+  margin: 8px 0 5px;
+}
+
+.queue-overview-info p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.queue-status-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.queue-status-badge.open {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.queue-status-badge.paused {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.queue-status-badge.closed {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Statistics */
+
+.queue-management-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.queue-management-stat {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.queue-management-stat > svg {
+  color: #2563eb;
+  background: #eff6ff;
+  padding: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+}
+
+.queue-management-stat div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.queue-management-stat span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.queue-management-stat strong {
+  color: #172554;
+  font-size: 23px;
+}
+
+/* Section Headings */
+
+.queue-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.queue-section-heading h2 {
+  color: #172554;
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.queue-section-heading p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Queue Controls */
+
+.queue-controls-section,
+.currently-serving-section,
+.waiting-list-section {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.queue-control-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.queue-control-buttons button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: white;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.queue-control-buttons button:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+.queue-control-buttons .open-control.active {
+  background: #dcfce7;
+  color: #15803d;
+  border-color: #86efac;
+}
+
+.queue-control-buttons .pause-control.active {
+  background: #fef3c7;
+  color: #b45309;
+  border-color: #fcd34d;
+}
+
+.queue-control-buttons .close-control.active {
+  background: #fee2e2;
+  color: #b91c1c;
+  border-color: #fca5a5;
+}
+
+/* Currently Serving */
+
+.current-ticket-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  background: #f8faff;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+}
+
+.current-ticket-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 12px;
+}
+
+.current-ticket-info {
+  flex: 1;
+}
+
+.current-ticket-info span {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.current-ticket-info h2 {
+  color: #1d4ed8;
+  font-size: 25px;
+  margin: 5px 0;
+}
+
+.current-ticket-info p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.current-ticket-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.current-ticket-actions button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.complete-ticket-button {
+  background: #16a34a;
+  color: white;
+}
+
+.complete-ticket-button:hover {
+  background: #15803d;
+}
+
+.skip-ticket-button {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.skip-ticket-button:hover {
+  background: #e2e8f0;
+}
+
+.no-current-ticket {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px;
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.no-current-ticket p {
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Call Next Button */
+
+.call-next-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.call-next-button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.call-next-button:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* Waiting List */
+
+.waiting-list-count {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.waiting-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.waiting-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.waiting-table th {
+  padding: 14px 12px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.waiting-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+}
+
+.waiting-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.waiting-table td strong {
+  color: #1d4ed8;
+}
+
+.arrival-time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+}
+
+.waiting-status {
+  background: #fef3c7;
+  color: #b45309;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.empty-waiting-list {
+  text-align: center;
+  color: #94a3b8 !important;
+  padding: 30px !important;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .queue-management-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .current-ticket-card {
+    flex-wrap: wrap;
+  }
+
+  .current-ticket-actions {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .queue-overview-card {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .queue-control-buttons {
+    flex-direction: column;
+  }
+
+  .queue-control-buttons button {
+    width: 100%;
+  }
+
+  .current-ticket-actions {
+    flex-direction: column;
+  }
+
+  .current-ticket-actions button {
+    justify-content: center;
+  }
+
+  .queue-controls-section,
+  .currently-serving-section,
+  .waiting-list-section {
+    padding: 18px;
+  }
+
+  .queues-page-heading h1 {
+    font-size: 25px;
+  }
+}
+
+/* Reset Demo Button */
+
+.reset-demo-button {
+  margin-top: 14px;
+  padding: 9px 16px;
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reset-demo-button:hover {
+  background: #fecaca;
+  border-color: #fca5a5;
+}
+
+.reset-demo-button:active {
+  transform: scale(0.98);
+}
